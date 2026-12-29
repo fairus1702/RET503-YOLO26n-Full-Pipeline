@@ -1,0 +1,10 @@
+# Dependensi Python P1 - P11 (Windows; di Ubuntu ROS2 pasang lewat panduan P12)
+opencv-python==5.0.0.93
+ultralytics==8.4.182
+mlflow==3.18.1
+onnx==1.24.0
+onnxruntime==1.32.0
+onnxslim==0.1.101
+openvino==2026.5.1
+nncf==3.5.0
+PyYAML==6.0.3

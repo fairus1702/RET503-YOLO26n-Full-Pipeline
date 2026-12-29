@@ -1,0 +1,102 @@
+[
+  {
+    "nama": "E1-pt",
+    "file": "champion/best.pt",
+    "format": "pt",
+    "imgsz": 416,
+    "val_mAP50": 0.9939,
+    "val_mAP50_95": 0.9698,
+    "val_precision": 0.9695,
+    "val_recall": 0.9998,
+    "latency_ms": 16.97,
+    "latency_p95_ms": 18.7,
+    "fps": 58.9,
+    "ap_per_kelas": {
+      "balok_hijautua": 0.9889,
+      "balok_hitam": 0.9501,
+      "balok_merahmuda": 0.9702
+    },
+    "perangkat": "Laptop CPU",
+    "ukuran_mb": 5.42
+  },
+  {
+    "nama": "E1-onnx",
+    "file": "champion/best.onnx",
+    "format": "onnx",
+    "imgsz": 416,
+    "val_mAP50": 0.9934,
+    "val_mAP50_95": 0.9673,
+    "val_precision": 0.9625,
+    "val_recall": 1.0,
+    "latency_ms": 13.58,
+    "latency_p95_ms": 16.89,
+    "fps": 73.6,
+    "ap_per_kelas": {
+      "balok_hijautua": 0.9892,
+      "balok_hitam": 0.946,
+      "balok_merahmuda": 0.9668
+    },
+    "perangkat": "Laptop CPU",
+    "ukuran_mb": 9.76
+  },
+  {
+    "nama": "E1-openvino",
+    "file": "champion/best_openvino_model",
+    "format": "openvino",
+    "imgsz": 416,
+    "val_mAP50": 0.9934,
+    "val_mAP50_95": 0.9673,
+    "val_precision": 0.9627,
+    "val_recall": 1.0,
+    "latency_ms": 15.19,
+    "latency_p95_ms": 16.3,
+    "fps": 65.8,
+    "ap_per_kelas": {
+      "balok_hijautua": 0.9892,
+      "balok_hitam": 0.9458,
+      "balok_merahmuda": 0.967
+    },
+    "perangkat": "Laptop CPU",
+    "ukuran_mb": 9.97
+  },
+  {
+    "nama": "E1-openvino-int8",
+    "file": "champion/best_int8_openvino_model",
+    "format": "openvino-int8",
+    "imgsz": 416,
+    "val_mAP50": 0.9939,
+    "val_mAP50_95": 0.9007,
+    "val_precision": 0.9664,
+    "val_recall": 1.0,
+    "latency_ms": 14.22,
+    "latency_p95_ms": 23.48,
+    "fps": 70.3,
+    "ap_per_kelas": {
+      "balok_hijautua": 0.9183,
+      "balok_hitam": 0.8939,
+      "balok_merahmuda": 0.8899
+    },
+    "perangkat": "Laptop CPU",
+    "ukuran_mb": 3.28
+  },
+  {
+    "nama": "E1-pruned30",
+    "file": "champion/best_pruned30.pt",
+    "format": "pt",
+    "imgsz": 416,
+    "val_mAP50": 0.9895,
+    "val_mAP50_95": 0.9188,
+    "val_precision": 0.9643,
+    "val_recall": 0.9619,
+    "latency_ms": 16.85,
+    "latency_p95_ms": 18.41,
+    "fps": 59.3,
+    "ap_per_kelas": {
+      "balok_hijautua": 0.9245,
+      "balok_hitam": 0.9151,
+      "balok_merahmuda": 0.9167
+    },
+    "perangkat": "Laptop CPU",
+    "ukuran_mb": 5.45
+  }
+]

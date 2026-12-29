@@ -1,0 +1,13 @@
+# Virtual environment (4.5 GB, binary Windows >100 MB, tidak kompatibel di Ubuntu)
+venv/
+.venv/
+
+# Cache Python & editor/OS
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+{
+  "nama": "E1-pt",
+  "file": "champion/best.pt",
+  "format": "pt",
+  "imgsz": 416,
+  "val_mAP50": 0.9939,
+  "val_mAP50_95": 0.9698,
+  "val_precision": 0.9695,
+  "val_recall": 0.9998,
+  "latency_ms": 16.97,
+  "latency_p95_ms": 18.7,
+  "fps": 58.9,
+  "ap_per_kelas": {
+    "balok_hijautua": 0.9889,
+    "balok_hitam": 0.9501,
+    "balok_merahmuda": 0.9702
+  },
+  "perangkat": "Laptop CPU",
+  "ukuran_mb": 5.42
+}

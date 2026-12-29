@@ -1,0 +1,20 @@
+{
+  "nama": "E1-pruned30",
+  "file": "champion/best_pruned30.pt",
+  "format": "pt",
+  "imgsz": 416,
+  "val_mAP50": 0.9895,
+  "val_mAP50_95": 0.9188,
+  "val_precision": 0.9643,
+  "val_recall": 0.9619,
+  "latency_ms": 16.79,
+  "latency_p95_ms": 18.39,
+  "fps": 59.5,
+  "ap_per_kelas": {
+    "balok_hijautua": 0.9245,
+    "balok_hitam": 0.9151,
+    "balok_merahmuda": 0.9167
+  },
+  "perangkat": "Laptop CPU",
+  "ukuran_mb": 5.45
+}

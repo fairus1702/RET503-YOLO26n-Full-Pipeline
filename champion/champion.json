@@ -1,0 +1,9 @@
+{
+  "run_id": "b32bc576284845c29da973c807dd7348",
+  "nama": "E1_pretrained",
+  "imgsz": 416,
+  "data": "dataset_v1\\data.yaml",
+  "dataset_sidik_jari": "DF16F37A14AC",
+  "pytorch_val_mAP50_95": 0.97,
+  "pytorch_latency_ms": null
+}

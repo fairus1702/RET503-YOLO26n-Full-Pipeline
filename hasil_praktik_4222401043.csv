@@ -1,0 +1,4 @@
+eksperimen,perubahan,pretrained,mAP50,mAP50-95,precision,recall,inferensi_ms,waktu_latih_menit,imgsz,bobot
+E1_pretrained,-,True,0.9939,0.97,0.9687,0.9959,3.58,2.61,416,C:\Users\LOQ\Documents\KULIAH\RE503 - Computer Vision\Project_1\Project1_YOLO\hasil_praktik\E1_pretrained\weights\best.pt
+E2_scratch,-,False,0.942,0.688,0.9177,0.9524,3.44,2.46,416,C:\Users\LOQ\Documents\KULIAH\RE503 - Computer Vision\Project_1\Project1_YOLO\hasil_praktik\E2_scratch\weights\best.pt
+E3_tuning,imgsz=640,True,0.9919,0.9613,0.9488,0.977,4.54,3.46,640,C:\Users\LOQ\Documents\KULIAH\RE503 - Computer Vision\Project_1\Project1_YOLO\hasil_praktik\E3_tuning\weights\best.pt

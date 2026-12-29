@@ -1,0 +1,20 @@
+{
+  "nama": "E1-openvino-int8",
+  "file": "champion/best_int8_openvino_model",
+  "format": "openvino-int8",
+  "imgsz": 416,
+  "val_mAP50": 0.9939,
+  "val_mAP50_95": 0.9007,
+  "val_precision": 0.9664,
+  "val_recall": 1.0,
+  "latency_ms": 14.22,
+  "latency_p95_ms": 23.48,
+  "fps": 70.3,
+  "ap_per_kelas": {
+    "balok_hijautua": 0.9183,
+    "balok_hitam": 0.8939,
+    "balok_merahmuda": 0.8899
+  },
+  "perangkat": "Laptop CPU",
+  "ukuran_mb": 3.28
+}

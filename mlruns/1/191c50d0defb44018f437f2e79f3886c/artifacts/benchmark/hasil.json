@@ -1,0 +1,20 @@
+{
+  "nama": "E1-onnx",
+  "file": "champion/best.onnx",
+  "format": "onnx",
+  "imgsz": 416,
+  "val_mAP50": 0.9934,
+  "val_mAP50_95": 0.9673,
+  "val_precision": 0.9625,
+  "val_recall": 1.0,
+  "latency_ms": 13.58,
+  "latency_p95_ms": 16.89,
+  "fps": 73.6,
+  "ap_per_kelas": {
+    "balok_hijautua": 0.9892,
+    "balok_hitam": 0.946,
+    "balok_merahmuda": 0.9668
+  },
+  "perangkat": "Laptop CPU",
+  "ukuran_mb": 9.76
+}

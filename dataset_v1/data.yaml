@@ -1,0 +1,7 @@
+﻿train: images/train
+val: images/val
+test: images/test
+names:
+  0: balok_hijautua
+  1: balok_hitam
+  2: balok_merahmuda
