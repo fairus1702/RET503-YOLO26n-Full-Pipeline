@@ -1,0 +1,978 @@
+vid normal
+
+subaru@lokal:~$ ros2 topic echo /aksi_pemilah
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hitam
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hitam
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hitam
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hitam
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_hijautua
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_hitam
+---
+data: balok_merahmuda
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_merahmuda
+---
+data: balok_hitam
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_hitam
+---
+data: balok_merahmuda
+---
+data: balok_hitam
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+^Csubaru@lokal:~$
+
+vid redup
+
+subaru@lokal:~$ ros2 topic echo /aksi_pemilah
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+^Csubaru@lokal:~$
+
+vid backlight
+
+subaru@lokal:~$ ros2 topic echo /aksi_pemilah
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_hitam
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_hitam
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+data: balok_merahmuda
+---
+^Csubaru@lokal:~$
+
+

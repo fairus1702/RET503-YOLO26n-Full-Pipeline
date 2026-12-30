@@ -29,6 +29,8 @@ class DeteksiNode(Node):
 
     def terima(self, msg):
         frame = self.bridge.imgmsg_to_cv2(msg, "bgr8")
+        if frame is None or frame.size == 0:
+            return
         r = self.model.predict(frame, imgsz=self.imgsz, conf=self.conf, device=self.device, verbose=False)[0]
         out = Detection2DArray(header=msg.header)
         for (x, y, w, h), c, s in zip(r.boxes.xywh.tolist(), r.boxes.cls.tolist(), r.boxes.conf.tolist()):
@@ -47,6 +49,7 @@ class DeteksiNode(Node):
             self.pub_aksi.publish(String(data=terbaik.results[0].hypothesis.class_id))
         self.n += 1
         if self.folder and (not skor or max(skor) < self.conf + 0.15) and self.n % 10 == 0:
+            os.makedirs(self.folder, exist_ok=True)
             cv2.imwrite(os.path.join(self.folder, f"ragu_{msg.header.stamp.sec}_{self.n}.jpg"), frame)
 
         # latency end-to-end: dari stempel waktu kamera sampai hasil terbit
